@@ -31,7 +31,6 @@ export default function App() {
           <Route path={ROUTES.importCars} element={<ImportPage container={container} />} />
           <Route path={ROUTES.candidates} element={<CandidatesPage container={container} />} />
           <Route path={ROUTES.watchlist} element={<WatchlistPage />} />
-          <Route path={ROUTES.importCars} element={<ImportPage container={container} />} />
           <Route path="*" element={<Navigate to={ROUTES.ranking} replace />} />
         </Routes>
       </AppShell>
